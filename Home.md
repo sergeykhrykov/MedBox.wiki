@@ -1,12 +1,14 @@
-# Welcome to the MedBox wiki! #
+## Welcome to the MedBox wiki! ##
 
-## About ##
+### About ###
 MedBox is a framework for creating applications with 3D modeling features for healthcare organizations.
 
-## Architecture ##
+### Architecture ###
 MedBox consists of the following modules:
+- Segmentation
 - Solid Modeling
-- 3D Surface Processing
+- 3D Mesh Processing
+- I/O
 
-## Development ##
+### Development ###
 MedBox is developed mainly in C++.
